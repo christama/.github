@@ -41,7 +41,7 @@ Useful toolkit for system administrators and web developers.
 
 ### CTimer
 
-[CTimer official repository](https://github.com/BlindZoneLLC/ctimer-apk)
+[CTimer official repository](https://github.com/BlindZoneApps/ctimer-apk)
 
 Simple timer & stopwatch app.
 
